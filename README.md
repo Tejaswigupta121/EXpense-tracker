@@ -2,8 +2,6 @@
 
 A console-based Personal Expense Tracker built with Core Java. It records daily expenses, displays them in a table, calculates totals, shows a category-wise summary, and saves all data to a local CSV file so nothing is lost when the program closes.
 
-This project is intended as a beginner-friendly B.Tech portfolio project covering fundamental Java concepts.
-
 ---
 
 ## Project Objectives
